@@ -3,7 +3,7 @@
 
 I am the founder of **TwoSix Studios**. 
 
-I spent years working inside the supply chain—from managing inventory and dispatching fleets to driving dedicated local routes as a professional truck driver. I started learning Python to build the practical, fast-moving tools I actually needed but could never find on the job. 
+I spent over 15 years working inside the supply chain—from managing inventory and dispatching fleets to driving dedicated local routes as a professional truck driver. I started learning Python to build the practical, fast-moving tools I actually needed but could never find on the job. 
 
 My background gives me a distinct engineering advantage: I don't build software based on academic theory. I build it based on how operations actually run in the physical world.
 
