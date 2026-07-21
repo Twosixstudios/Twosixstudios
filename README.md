@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi, I'm Erik 👋
 
 I am the founder of **TwoSix Studios**. 
